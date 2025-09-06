@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp</title>
+    <style>
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h2>Sign Up</h2>
+    <form action="/newusr" method="post">
+        <textarea name="id" id="id" readonly cols="35" rows="1"><%= id %></textarea>
+        <br>
+        <br>
+        <input type="text" name="username" placeholder="Enter your username" required>
+        <br>
+        <br>
+        <input type="email" name="email" id="email" placeholder="Enter your email" required>
+        <br>
+        <br>
+        <input type="password" name="password" id="password" placeholder="Strong password">
+        <br>
+        <br>
+        <button>Sign Up</button>
+    </form>
+</body>
+</html>
